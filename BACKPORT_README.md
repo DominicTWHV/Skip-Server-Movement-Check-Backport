@@ -14,7 +14,7 @@ Updated to use Fabric 1.20.1 compatible versions:
 ### 2. build.gradle
 - Changed Java version from 21 to 17 (required for Minecraft 1.20.1)
 - Updated `fabric-loom` plugin configuration to use buildscript approach
-- Plugin version: 1.10-SNAPSHOT → 1.4.4
+- Plugin version: 1.10-SNAPSHOT (kept to avoid empty remapped JAR output)
 
 ### 3. src/main/resources/fabric.mod.json
 Updated dependency versions:
